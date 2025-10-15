@@ -1,7 +1,7 @@
 <h1>🧠 Página principal – Home</h1>
 
 <p>Bem-vindo à <strong>Wiki Oficial de MurilloED</strong>, um espaço dedicado ao compartilhamento de <strong>conhecimento em tecnologia, pesquisa, ciências e inovação</strong>.<br>
-Aqui você encontrará <strong>materiais de TI</strong>, <strong>artigos científicos</strong>, <strong>projetos de pesquisa</strong>, <strong>conteúdos educacionais</strong> e <strong>livros autorais</strong> que integram prática e teoria.</p>
+Aqui você encontrará minhas produções <strong>materiais de TI</strong>, <strong>artigos científicos</strong>, <strong>projetos de pesquisa</strong>, <strong>conteúdos educacionais</strong> e <strong>livros autorais</strong> que integram prática e teoria.</p>
 
 <h3>📚 Explore as seções:</h3>
 <ul>
